@@ -10,13 +10,13 @@ I believe in learning by building, experimenting with new technologies, and chal
 
 ##  About Me
 
-- 🎓 17-year-old high school student from Bengaluru, India.
-- 🚀 Aspiring Software Engineer.
-- 🐍 Currently working with Python and Flask.
-- 🧠 Learning Data Structures and Algorithms.
-- ⚙️ Interested in backend engineering, databases, APIs, and system design.
-- 🛠️ Building practical projects and documenting my learning journey.
-- 📈 Always curious about learning new technologies and improving my skills.
+- 17-year-old high school student from Bengaluru, India.
+- Aspiring Software Engineer.
+- Currently working with Python and Flask.
+- Learning Data Structures and Algorithms.
+- Interested in backend engineering, databases, APIs, and system design.
+- Building practical projects and documenting my learning journey.
+- Always curious about learning new technologies and improving my skills.
 
 ## Tech Stack
 
@@ -72,4 +72,4 @@ I'm at the beginning of my journey, and this GitHub profile is where I'll docume
 
 ---
 
-**Thanks for stopping by!** 🚀
+**Thanks for stopping by!** 
